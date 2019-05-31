@@ -1,1 +1,1 @@
-![ER-daigram](https://user-images.githubusercontent.com/18693912/58704511-f1777300-83b4-11e9-8d9e-3be2c17532fd.png)
+![ER-diagram](https://user-images.githubusercontent.com/18693912/58721220-08ca5680-83dd-11e9-9979-4fb4a48da603.png)
